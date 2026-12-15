@@ -9,5 +9,3 @@ i build ml and analytics projects that answer business questions.
 - [since](https://github.com/groovycatblaze/since): nse watchlist that ranks by surprise, not size · [live](https://groovycatblaze.github.io/since/)
 - [aegis-agent](https://github.com/groovycatblaze/aegis-agent): governed ai agent, 99% vs 88% governed task success · [live](https://groovycatblaze.github.io/aegis-agent/)
 - [nfhs5-health-risk](https://github.com/groovycatblaze/nfhs5-health-risk): health risk index + clustering across 31 states/uts · [live](https://groovycatblaze.github.io/nfhs5-health-risk/)
-
-**reach me:** ruchika.metkar@gmail.com · [linkedin](https://www.linkedin.com/in/ruchika-metkar/)
